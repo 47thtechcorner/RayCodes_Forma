@@ -1,0 +1,7 @@
+frame_name,arm_count,wheelbase_mm,arm_width_mm,plate_thickness_mm,prop_diameter_mm,duct_height_mm,motor_pattern_mm
+Micro-3-Inch,4,140,8.0,2.5,76.0,0.0,12.0
+Freestyle-5-Inch,4,225,12.0,4.0,127.0,0.0,16.0
+Cinewhoop-Ducted,4,160,10.0,3.0,76.0,24.0,12.0
+LongRange-7-Inch,4,315,14.0,5.0,178.0,0.0,16.0
+HeavyLift-Hex-6,6,380,16.0,5.5,203.0,0.0,19.0
+
